@@ -12,8 +12,28 @@
 
 ---
 
+## 1-Click Install (`npx`)
+
+> **Instant skill install** — zero REA required; puts your custom fonts, icons, images, and themes first with verified responsive code.
+
+```bash
+# 1-Click Skill Install (Global — All Detected AI Agents)
+npx -y skills add enzosrs/ai-engineer-skill -g -y
+
+# Or install into the current project workspace only
+npx -y skills add enzosrs/ai-engineer-skill -y
+```
+
+**1-Click Windows Setup (Skill + Node Check + Chrome DevTools MCP):**
+```powershell
+git clone --depth 1 https://github.com/enzosrs/ai-engineer-skill.git "$env:TEMP\ai-engineer-skill"; powershell -ExecutionPolicy Bypass -File "$env:TEMP\ai-engineer-skill\scripts\setup.ps1"
+```
+
+---
+
 ## Table of Contents
 
+- [1-Click Install (`npx`)](#1-click-install-npx)
 - [Why Use Precision AI Engineer?](#why-use-precision-ai-engineer)
 - [How It Works](#how-it-works)
 - [Supported AI Agents & Tech Stacks](#supported-ai-agents-and-tech-stacks)
