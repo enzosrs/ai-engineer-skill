@@ -105,6 +105,16 @@ npx skills add enzosrs/ai-engineer-skill --global
 git clone https://github.com/enzosrs/ai-engineer-skill.git ~/.agents/skills/precision-ai-engineer
 ```
 
+### Option 3: One-Command Windows Setup (`setup.ps1`)
+
+Installs the skill to Antigravity/detected agents, checks Node.js, and registers `chrome-devtools-mcp` safely (with config backup):
+
+```powershell
+git clone https://github.com/enzosrs/ai-engineer-skill.git
+cd ai-engineer-skill
+powershell -ExecutionPolicy Bypass -File .\scripts\setup.ps1
+```
+
 ---
 
 ## Setup & Verification Tools
@@ -165,6 +175,8 @@ precision-ai-engineer/
 ├── README.md                                    # Installation, setup, cookbook & documentation
 ├── LICENSE                                      # MIT License
 ├── .gitignore
+├── scripts/
+│   └── setup.ps1                                # One-command installer + Node & DevTools MCP setup
 └── references/
     ├── clean-code-principles.md                 # Invariants, boundary validation, concurrency, DRY craft
     ├── ui-ux-craft-nextjs.md                    # Pluggable assets, icons-only rules, responsive & A11y specs
