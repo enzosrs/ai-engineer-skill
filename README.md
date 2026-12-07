@@ -36,6 +36,7 @@ git clone --depth 1 https://github.com/enzosrs/ai-engineer-skill.git "$env:TEMP\
 - [1-Click Install (`npx`)](#1-click-install-npx)
 - [Why Use Precision AI Engineer?](#why-use-precision-ai-engineer)
 - [How It Works](#how-it-works)
+- [What Can This Skill Do?](#what-can-this-skill-do)
 - [Supported AI Agents & Tech Stacks](#supported-ai-agents-and-tech-stacks)
 - [Core Capabilities & Key Features](#core-capabilities-and-key-features)
 - [Quick Start & Installation (`add-skill`)](#quick-start-and-installation-add-skill)
@@ -43,7 +44,6 @@ git clone --depth 1 https://github.com/enzosrs/ai-engineer-skill.git "$env:TEMP\
 - [Usage Guide & Prompt Cookbook](#usage-guide-and-prompt-cookbook)
 - [Frequently Asked Questions (FAQ)](#frequently-asked-questions-faq)
 - [Repository Structure](#repository-structure)
-- [SEO Keywords & GitHub Topics](#seo-keywords-and-github-topics)
 - [Contributing, Community & License](#contributing-community-and-license)
 
 ---
@@ -80,6 +80,24 @@ Most AI coding tools hallucinate edits on files they barely read, break sibling 
       ▼
 4. Verify After Final Edit (tsc + lint + tests + Responsive Browser Viewports + git diff Audit)
 ```
+
+### How It Activates & Operates Inside Your Agent
+1. **Rule 0 — User Intent Comes First:** Locks your explicit design choices (colors, fonts, custom SVGs, images, layout, framework) first so the agent enhances *your* vision instead of forcing cookie-cutter defaults.
+2. **Read-Before-Edit & Scope Control:** Forces the agent to search callers, read full implementations, and touch strictly what you asked for—never deleting unrelated comments or doing surprise rewrites.
+3. **Final Verification & Blast-Radius Gate:** Blocks "Done!" claims until tests, `tsc --noEmit`, lint, `git diff` review, and live `320px/375px/768px/1440px` browser checks pass **after** the last edit.
+
+---
+
+## What Can This Skill Do?
+
+| Engineering / UI Task | Concrete Output & Quality Standards |
+| :--- | :--- |
+| **User-First Figma-Grade Web & App UI** | Builds Next.js, React, Vite, Vue, Astro, or single-file HTML/CSS/JS interfaces plugging in **your** fonts, custom images, brand hexes, and icon packs seamlessly. |
+| **Strict Zero-Emoji (Vector Icons Only)** | Never clutters UI buttons, badges, headers, or alerts with Unicode emojis—always uses crisp uniform-stroke SVGs (`lucide-react`, Heroicons, or custom SVG paths). |
+| **True Multi-Device Responsiveness** | Guarantees `scrollWidth <= innerWidth` from **`320px` small phones up to `1440px+` desktops**, `100dvh` safe areas, `40–44px+` touch targets, and keyboard/screen-reader A11y (`Escape`, focus traps, `aria-live`). |
+| **60fps Performance & Clean States** | Uses Next.js Server Components by default, GPU-only motion (`transform`/`opacity`), explicit image sizing (`CLS < 0.05`), skeletons, empty states, and inline error recovery. |
+| **Root-Cause Bug Fixing & Clean Code** | Fixes invariants, async cancellations (`AbortController`), null boundaries, shallow nesting (`<= 3` levels), and extracts duplicated blocks cleanly. |
+| **Regression & Caller Blast-Radius Audit** | Traces every downstream type consumer and caller across the repo and verifies all checks pass after the final change. |
 
 ---
 
@@ -201,17 +219,6 @@ precision-ai-engineer/
     ├── clean-code-principles.md                 # Invariants, boundary validation, concurrency, DRY craft
     ├── ui-ux-craft-nextjs.md                    # Pluggable assets, icons-only rules, responsive & A11y specs
     └── verification-and-blast-radius.md         # Post-edit test gate, git diff review & caller trace
-```
-
----
-
-## SEO Keywords & GitHub Topics
-
-```text
-ai-coding-skill, clean-code, precision-engineering, nextjs-ui, react-ui, figma-to-code,
-tailwind-css, responsive-design, user-first-design, anti-ai-slop, icons-only-ui,
-accessibility, blast-radius-audit, agent-skill, claude-code-skill, antigravity-skill,
-cursor-skill, skills-sh
 ```
 
 ---
